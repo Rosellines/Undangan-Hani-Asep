@@ -1,0 +1,22 @@
+{
+  "wishes": [
+    {
+      "id": "wish-1775586237156",
+      "name": "Dicky",
+      "message": "COngratttttttttttt",
+      "createdAt": "2026-04-07T18:23:57.156Z"
+    },
+    {
+      "id": "seed-1",
+      "name": "Euis Nuranda",
+      "message": "Semoga menjadi keluarga yang sakinah, mawaddah, warahmah dan selalu bahagia.",
+      "createdAt": "2026-04-08T00:00:00+07:00"
+    },
+    {
+      "id": "seed-2",
+      "name": "Opeet",
+      "message": "Selamat menempuh hidup baru untuk Hani dan Asep. Lancar sampai hari H.",
+      "createdAt": "2026-04-08T00:00:00+07:00"
+    }
+  ]
+}

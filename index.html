@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wedding Invitation | Hani & Asep</title>
+<meta name="description" content="Undangan pernikahan online Hani & Asep dengan tema biru, putih, dan aksen gold.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<audio
+  id="weddingMusic"
+  loop
+  preload="auto"
+  playsinline
+  src="assets/audio/wedding-theme.mp3"
+></audio>
+
+<div class="music-pill" id="musicPill" aria-live="polite">
+  <button id="musicToggle" type="button" aria-label="Putar atau hentikan musik">
+    <span class="music-icon"></span>
+    <span id="musicLabel">Musik Off</span>
+  </button>
+</div>
+
+<div class="opening-screen" id="openingScreen">
+  <div class="opening-spotlight" id="openingSpotlight"></div>
+  <div class="opening-ornament ornament-top-left"></div>
+  <div class="opening-ornament ornament-top-right"></div>
+  <div class="opening-card">
+    <p class="eyebrow">The Wedding of</p>
+    <h1 class="script-title">Hani &amp; Asep</h1>
+    <p class="opening-copy">“Ya Allah, satukanlah hati kami dalam cinta-Mu, dan jadikan pernikahan ini sebagai jalan menuju keberkahan.”.</p>
+    <p class="guest-label">Kepada Yth. Bapak/Ibu/Saudara/i</p>
+    <p class="guest-name">Tamu Undangan</p>
+    <button class="primary-button" id="openInvitation" type="button">Buka Undangan</button>
+  </div>
+  <div class="opening-ornament ornament-bottom-left"></div>
+  <div class="opening-ornament ornament-bottom-right"></div>
+</div>
+
+<div class="page-shell">
+  <div class="global-ornaments" aria-hidden="true">
+    <span class="bloom bloom-one"></span>
+    <span class="bloom bloom-two"></span>
+    <span class="bloom bloom-three"></span>
+    <span class="petal petal-one"></span>
+    <span class="petal petal-two"></span>
+    <span class="petal petal-three"></span>
+    <span class="vine vine-left"></span>
+    <span class="vine vine-right"></span>
+  </div>
+  <div class="ambient-particles" aria-hidden="true">
+    <span class="dust dust-1"></span>
+    <span class="dust dust-2"></span>
+    <span class="dust dust-3"></span>
+    <span class="dust dust-4"></span>
+    <span class="dust dust-5"></span>
+    <span class="dust dust-6"></span>
+    <span class="dust dust-7"></span>
+    <span class="dust dust-8"></span>
+    <span class="dust dust-9"></span>
+    <span class="dust dust-10"></span>
+    <span class="dust dust-11"></span>
+    <span class="dust dust-12"></span>
+  </div>
+  <header class="hero-section">
+    <div class="hero-overlay"></div>
+    <div class="hero-particles">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <nav class="floating-nav">
+      <a href="#mempelai">Mempelai</a>
+      <a href="#acara">Acara</a>
+      <a href="#galeri">Galeri</a>
+      <a href="#ucapan">Ucapan</a>
+    </nav>
+    <div class="hero-content reveal-up">
+      <p class="eyebrow">Undangan Pernikahan</p>
+      <div class="hero-nameplate">
+        <div class="name-sparkles" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <h1 class="script-title hero-title">Hani &amp; Asep</h1>
+      </div>
+      <p class="hero-subtitle">“Semoga langkah awal ini menjadi perjalanan indah yang dipenuhi cinta, keberkahan, dan kebahagiaan tanpa akhir.”</p>
+      <div class="hero-date">
+        <span>Selasa</span>
+        <span>16 Juni 2026</span>
+        <span>Puloampel</span>
+      </div>
+      <div class="hero-actions">
+        <a class="primary-button" href="#acara">Lihat Detail Acara</a>
+        <a class="secondary-button" href="#galeri">Lihat Galeri</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span></span>
+      Scroll
+    </div>
+  </header>
+
+  <main>
+    <section class="quote-section section-card reveal-up decorated-section">
+      <div class="section-ornament left"></div>
+      <div class="section-ornament right"></div>
+      <p class="quote-mark">"</p>
+      <p class="quote-text">Dan di antara tanda-tanda kebesaran-Nya, Dia menciptakan untukmu pasangan hidup dari jenismu sendiri agar kamu merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang.</p>
+      <p class="quote-source">QS. Ar-Rum: 21</p>
+    </section>
+
+    <section class="couple-section decorated-section" id="mempelai">
+      <div class="section-heading reveal-up">
+        <p class="eyebrow">Mempelai</p>
+        <h2>Sepasang Hati dalam Satu Janji Suci</h2>
+      </div>
+      <div class="couple-grid">
+        <article class="person-card reveal-up">
+          <div class="photo-frame bride-photo"></div>
+          <p class="person-role">The Bride</p>
+          <h3 class="script-title person-name">Hani Matul Mubarokah</h3>
+          <p class="person-copy">Putri dari Bapak Fatani (Nanot) dan Ibu Neni Sumiyati.</p>
+          Sosok anggun yang membawa ketenangan dalam setiap langkah.</p>
+          <a href="https://instagram.com" target="_blank" rel="noreferrer">Instagram</a>
+        </article>
+        <div class="ampersand reveal-up">&amp;</div>
+        <article class="person-card reveal-up">
+          <div class="photo-frame groom-photo"></div>
+          <p class="person-role">The Groom</p>
+          <h3 class="script-title person-name">Asep Hidayatullah</h3>
+          <p class="person-copy">Putra dari Bapak Fakri dan Ibu Siti Hajijah.</p> 
+          Pribadi hangat yang melengkapi perjalanan cinta kami.</p>
+          <a href="https://instagram.com" target="_blank" rel="noreferrer">Instagram</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="countdown-section section-card reveal-up decorated-section">
+      <div class="section-heading">
+        <p class="eyebrow">Menuju Hari Bahagia</p>
+        <h2>Hitung Mundur Pernikahan</h2>
+      </div>
+      <div class="countdown-grid" id="countdown">
+        <div class="count-item">
+          <strong id="days">69</strong>
+          <span>Hari</span>
+        </div>
+        <div class="count-item">
+          <strong id="hours">07</strong>
+          <span>Jam</span>
+        </div>
+        <div class="count-item">
+          <strong id="minutes">00</strong>
+          <span>Menit</span>
+        </div>
+        <div class="count-item">
+          <strong id="seconds">00</strong>
+          <span>Detik</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="event-section decorated-section" id="acara">
+      <div class="section-heading reveal-up">
+        <p class="eyebrow">Detail Acara</p>
+        <h2>Mohon Kehadiran &amp; Doa Restu</h2>
+      </div>
+      <div class="event-grid">
+        <article class="event-card reveal-up">
+          <p class="event-tag">Akad Nikah</p>
+          <h3>Selasa, 16 Juni 2026</h3>
+          <p>08.00 WIB - Selesai</p>
+          <p>Kediaman mempelai Wanita<br>Kp Gondara RT/RW 002/001</p> 
+          <p>Ds Puloampel Kec Puloampel - 42455</p>
+          <a class="secondary-button" href="https://maps.google.com" target="_blank" rel="noreferrer">Buka Peta</a>
+        </article>
+        <article class="event-card reveal-up">
+          <p class="event-tag">Resepsi</p>
+          <h3>Selasa, 16 Juni 2026</h3>
+          <p>08.00 WIB - 00.00 WIB</p>
+          <p>Puloampel <br>Kp Gondara Ds Puloampel Kec Puloampel</p>
+          <a class="secondary-button" href="https://calendar.google.com" target="_blank" rel="noreferrer">Simpan Tanggal</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="location-section section-card reveal-up decorated-section" id="lokasi">
+      <div class="section-heading">
+        <p class="eyebrow">Lokasi Acara</p>
+        <h2>Temukan Lokasi Pernikahan Kami</h2>
+      </div>
+      <div class="location-grid">
+        <div class="map-frame">
+          <iframe
+            title="Peta lokasi pernikahan Hani dan Asep"
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Kp%20Gondara%20RT%2FRW%20002%2F001%2C%20Ds%20Puloampel%2C%20Kec%20Puloampel%2C%20Banten&z=16&output=embed"
+          ></iframe>
+        </div>
+        <div class="location-card">
+          <p class="event-tag">Google Maps</p>
+          <h3>Kediaman Mempelai Wanita</h3>
+          <p>Kp Gondara RT/RW 002/001</p>
+          <p>Desa Puloampel, Kecamatan Puloampel, Banten 42455</p>
+          <div class="location-actions">
+            <a class="primary-button" href="https://www.google.com/maps/search/?api=1&query=Kp+Gondara+RT%2FRW+002%2F001+Ds+Puloampel+Kec+Puloampel+Banten" target="_blank" rel="noreferrer">Buka Google Maps</a>
+            <a class="secondary-button" href="https://www.google.com/maps/dir/?api=1&destination=Kp+Gondara+RT%2FRW+002%2F001+Ds+Puloampel+Kec+Puloampel+Banten" target="_blank" rel="noreferrer">Rute ke Lokasi</a>
+          </div>
+        </div>
+      </div>
+      <div class="direction-card">
+        <div class="direction-image-wrap">
+          <img src="assets/images/denah-lokasi.jpg" alt="Denah lokasi menuju acara pernikahan Hani dan Asep" class="direction-image">
+        </div>
+        <div class="direction-copy">
+          <p class="event-tag">Denah Lokasi</p>
+          <h3>Panduan Arah Singkat</h3>
+          <p>Dari jalan utama Puloampel, masuk ke arah Kp Gondara lalu ikuti jalan desa sampai area kediaman mempelai wanita.</p>
+          <p>Gunakan denah ini sebagai panduan cepat, lalu klik Google Maps untuk navigasi paling akurat.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-section section-card reveal-up decorated-section">
+      <div class="section-heading">
+        <p class="eyebrow">Cerita Kami</p>
+        <h2>Perjalanan Cinta Hani &amp; Asep</h2>
+      </div>
+      <div class="story-timeline">
+        <article>
+          <span>2021</span>
+          <h3>Awal Pertemuan</h3>
+          <p>Kami dipertemukan dalam momen sederhana yang kemudian menjadi awal dari cerita yang indah.</p>
+        </article>
+        <article>
+          <span>2023</span>
+          <h3>Meneguhkan Hati</h3>
+          <p>Waktu mengajarkan kami bahwa cinta terbaik tumbuh bersama, saling mendukung, dan saling menjaga.</p>
+        </article>
+        <article>
+          <span>2026</span>
+          <h3>Menuju Pelaminan</h3>
+          <p>Dengan penuh syukur, kami memutuskan melangkah ke jenjang pernikahan dan memulai bab baru bersama.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="gallery-section decorated-section" id="galeri">
+      <div class="section-heading reveal-up">
+        <p class="eyebrow">Momen Pilihan</p>
+        <h2>Galeri Prewedding</h2>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-card reveal-up tall"></figure>
+        <figure class="gallery-card reveal-up"></figure>
+        <figure class="gallery-card reveal-up"></figure>
+        <figure class="gallery-card reveal-up wide"></figure>
+      </div>
+    </section>
+
+    <section class="gift-section section-card reveal-up decorated-section" id="angpao">
+      <div class="section-heading">
+        <p class="eyebrow">Hadiah Digital</p>
+        <h2>Kirim Angpao &amp; QRIS</h2>
+      </div>
+      <div class="gift-grid">
+        <div class="gift-card qris-card">
+          <p class="event-tag">QRIS</p>
+          <h3>Scan untuk Angpao Digital</h3>
+          <img src="assets/images/qris-placeholder.jpg" alt="QRIS angpao digital Hani dan Asep" class="qris-image">
+          <p class="gift-note">Tempatkan file QRIS asli Anda di posisi ini agar tamu bisa langsung scan dari halaman undangan.</p>
+        </div>
+        <div class="gift-card">
+          <p class="event-tag">Informasi Penerima</p>
+          <h3>Hani &amp; Asep</h3>
+          <p>Dompet digital / QRIS Wedding Gift</p>
+          <p class="gift-note">Jika Anda ingin, saya bisa ganti placeholder ini dengan QRIS asli, nomor rekening, atau e-wallet seperti DANA, OVO, GoPay, dan ShopeePay.</p>
+          <button class="secondary-button" type="button" id="copyGiftText" data-copy="Hani & Asep - Angpao Digital via QRIS">Salin Nama Penerima</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="rsvp-section section-card reveal-up decorated-section" id="ucapan">
+      <div class="section-heading">
+        <p class="eyebrow">Ucapan &amp; Doa</p>
+        <h2>Tinggalkan Pesan Manis</h2>
+      </div>
+      <form class="wish-form" id="wishForm">
+        <input type="text" id="wishName" placeholder="Nama Anda" required>
+        <textarea id="wishMessage" placeholder="Tuliskan doa dan ucapan terbaik..." rows="4" required></textarea>
+        <button class="primary-button" type="submit">Kirim Ucapan</button>
+      </form>
+      <p class="wish-feedback" id="wishFeedback" aria-live="polite"></p>
+      <div class="wish-list" id="wishList"></div>
+    </section>
+  </main>
+
+  <footer class="footer reveal-up">
+    <p class="script-title">Hani &amp; Asep</p>
+    <p>Terima kasih atas doa, restu, dan kehadiran Anda di hari bahagia kami.</p>
+  </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
